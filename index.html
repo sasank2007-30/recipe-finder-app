@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recipe Finder App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>Recipe Finder</h1>
+      <p>Search dishes from around the world and view full ingredients & cooking steps.</p>
+    </header>
+
+    <form id="search-form" class="search-bar" novalidate>
+      <input
+        type="text"
+        id="recipe-input"
+        placeholder="Search a dish (e.g., Chicken, Pasta, Curry, Cake)..."
+        autocomplete="off"
+        aria-label="Recipe name"
+      />
+      <button type="submit" class="btn-primary">Search</button>
+      <button type="button" id="random-btn" class="btn-secondary">Surprise Me</button>
+    </form>
+
+    <div id="status-message" class="status-message hidden" role="status"></div>
+    <div id="loader" class="loader hidden" aria-label="Loading"></div>
+
+    <main id="recipes-grid" class="recipes-grid"></main>
+  </div>
+
+  <!-- Recipe Details Modal -->
+  <div id="recipe-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-content">
+      <button type="button" id="close-modal" class="close-btn" aria-label="Close modal">&times;</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
