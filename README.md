@@ -12,10 +12,6 @@ A responsive web application built with **HTML5, CSS3, and Vanilla JavaScript (E
 ## API Used
 - [TheMealDB API](https://www.themealdb.com/api.php) — Free public endpoint, **no API key required**.
 
-## How to Run
-1. Unzip the project folder.
-2. Open `index.html` directly in any modern web browser (or use VS Code Live Server).
-3. Search for any dish or click **Surprise Me** to fetch a random recipe.
 
 ## Git & GitHub Workflow
 ```bash
